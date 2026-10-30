@@ -1,0 +1,79 @@
+#root {
+  width: 100%;
+  overflow: hidden;
+}
+
+.page-width,
+.section-wrap {
+  width: min(1120px, calc(100% - 96px));
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 20;
+  top: 12px;
+  left: 12px;
+  padding: 10px 14px;
+  color: #17241f;
+  background: #d5ef72;
+  transform: translateY(-160%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.section-label span {
+  color: var(--accent-text);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.section-heading {
+  margin: 0;
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  font-size: clamp(34px, 4vw, 51px);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 1.16;
+}
+
+.eyebrow {
+  font-size: 12px;
+}
+
+.button svg,
+.inline-link svg,
+.contact-email svg,
+.contact-links svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+@media (max-width: 760px) {
+  .page-width,
+  .section-wrap {
+    width: min(100% - 44px, 560px);
+  }
+}
+
+@media (max-width: 390px) {
+  .page-width,
+  .section-wrap {
+    width: calc(100% - 36px);
+  }
+}

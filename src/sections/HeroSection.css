@@ -1,0 +1,256 @@
+.hero {
+  position: relative;
+  display: flex;
+  min-height: max(720px, 100svh);
+  flex-direction: column;
+  overflow: hidden;
+  color: #fff;
+  background-color: #1d2729;
+  background-image: url('/images/hero-background.jpg');
+  background-position: center 45%;
+  background-size: cover;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgb(9 17 20 / 83%) 0%, rgb(10 18 21 / 61%) 43%, rgb(10 18 21 / 12%) 100%),
+    linear-gradient(0deg, rgb(9 17 20 / 40%) 0%, transparent 36%, rgb(9 17 20 / 13%) 100%);
+}
+
+.site-header,
+.hero-content,
+.scroll-cue,
+.hero-note {
+  position: relative;
+  z-index: 1;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 34px;
+}
+
+.wordmark {
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1.7px;
+  text-decoration: none;
+}
+
+.wordmark span {
+  color: #d5ef72;
+}
+
+.site-header nav,
+.hero-actions {
+  display: flex;
+  align-items: center;
+}
+
+.site-header nav {
+  gap: 28px;
+  color: rgb(255 255 255 / 84%);
+  font-size: 12px;
+}
+
+.site-header nav a,
+.text-link {
+  text-decoration: none;
+}
+
+.site-header nav a:hover,
+.text-link:hover {
+  color: #d5ef72;
+}
+
+.nav-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-contact svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.hero-content {
+  padding-top: clamp(94px, 14vh, 156px);
+  padding-bottom: 132px;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 27px;
+  color: rgb(255 255 255 / 80%);
+  letter-spacing: 0.4px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d5ef72;
+  box-shadow: 0 0 14px rgb(213 239 114 / 65%);
+}
+
+.hero h1 {
+  max-width: 770px;
+  margin: 0;
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  font-size: clamp(64px, 8.3vw, 104px);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 0.99;
+}
+
+.hero h1 span {
+  color: #d5ef72;
+}
+
+.hero-description {
+  max-width: 440px;
+  margin: 24px 0 0;
+  color: rgb(255 255 255 / 79%);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  gap: 28px;
+  margin-top: 35px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-height: 50px;
+  padding: 0 19px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.button-light {
+  color: #1a251e;
+  background: #f5f5ee;
+}
+
+.button-light:hover {
+  background: #d5ef72;
+}
+
+.text-link {
+  color: rgb(255 255 255 / 90%);
+  font-size: 12px;
+}
+
+.scroll-cue {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: auto;
+  padding-bottom: 34px;
+  color: rgb(255 255 255 / 70%);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.scroll-line {
+  width: 37px;
+  height: 1px;
+  background: #d5ef72;
+}
+
+.hero-note {
+  position: absolute;
+  right: max(48px, calc((100% - 1120px) / 2));
+  bottom: 34px;
+  margin: 0;
+  color: rgb(255 255 255 / 70%);
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .site-header nav {
+    gap: 18px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: max(720px, 100svh);
+    background-position: 61% center;
+  }
+
+  .hero-shade {
+    background:
+      linear-gradient(90deg, rgb(9 17 20 / 78%) 0%, rgb(10 18 21 / 54%) 70%, rgb(10 18 21 / 24%) 100%),
+      linear-gradient(0deg, rgb(9 17 20 / 38%) 0%, transparent 52%, rgb(9 17 20 / 16%) 100%);
+  }
+
+  .site-header {
+    padding-block: 24px;
+  }
+
+  .site-header nav {
+    gap: 14px;
+  }
+
+  .nav-secondary {
+    display: none;
+  }
+
+  .hero-content {
+    padding-top: clamp(108px, 18vh, 170px);
+    padding-bottom: 126px;
+  }
+
+  .hero h1 {
+    font-size: clamp(58px, 12vw, 82px);
+  }
+
+  .hero-description {
+    max-width: 390px;
+    font-size: 14px;
+  }
+
+  .hero-note {
+    display: none;
+  }
+}
+
+@media (max-width: 390px) {
+  .site-header nav {
+    gap: 14px;
+  }
+
+  .hero h1 {
+    font-size: 54px;
+  }
+
+  .hero-actions {
+    gap: 17px;
+  }
+
+  .button {
+    padding-inline: 13px;
+  }
+}

@@ -1,0 +1,99 @@
+.experience-section {
+  padding-block: 112px 120px;
+  background: var(--surface-alt);
+}
+
+.experience-layout {
+  display: grid;
+  grid-template-columns: 0.75fr 1.6fr;
+  gap: 70px;
+}
+
+.experience-content .section-heading {
+  margin-bottom: 37px;
+}
+
+.experience-card {
+  padding: 29px 0 31px;
+  border-top: 1px solid #dfe1da;
+}
+
+.experience-topline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.company {
+  margin: 0;
+  color: #223f32;
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.role {
+  margin: 5px 0 0;
+  color: #4f5953;
+  font-size: 13px;
+}
+
+.experience-date,
+.experience-location {
+  font-size: 12px;
+}
+
+.experience-date {
+  margin: 7px 0 0;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.experience-location {
+  margin: 12px 0 0;
+  color: var(--text-muted);
+}
+
+.experience-details {
+  display: grid;
+  gap: 11px;
+  margin: 22px 0 0;
+  padding-left: 17px;
+  color: #5e6861;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.experience-details li {
+  padding-left: 4px;
+}
+
+.experience-details li::marker {
+  color: #8ba355;
+}
+
+@media (max-width: 760px) {
+  .experience-section {
+    padding-block: 84px 90px;
+  }
+
+  .experience-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .experience-content .section-heading {
+    font-size: clamp(34px, 8vw, 46px);
+  }
+
+  .experience-topline {
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .experience-date {
+    margin-top: 3px;
+  }
+}
